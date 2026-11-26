@@ -105,3 +105,7 @@ path with the exported MKV's path.
 
 Unless stated otherwise, EidoDisc source code is offered under
 [GNU GPL-3.0-or-later](LICENSE).
+
+The mpv C API headers in mpv-sdk/include/ are copyright of the mpv project and distributed under the ISC License.
+
+Matroska is a trademark of the Matroska non-profit organization. Blu-ray and DVD are trademarks of their respective owners; EidoDisc is an independent open-source project and is not affiliated with or endorsed by them."
